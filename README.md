@@ -1,1 +1,5 @@
-# fullstack-project
+/node_modules/
+/dist/
+/data/
+npm-debug.log
+.env
